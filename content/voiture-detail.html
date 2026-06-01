@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails voiture</title>
+    <link rel="stylesheet" href="../style/main.css">
+</head>
+
+<body>
+
+<nav>
+    <ul class="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="produits.html">Voitures</a></li>
+        <li><a href="panier.html">Panier 🛒</a></li>
+    </ul>
+</nav>
+
+<section class="detail-page">
+    <div class="detail-card">
+        <div class="detail-image-card">
+            <img id="voiture-image" src="" alt="Voiture Luxe Auto">
+        </div>
+        <div class="detail-info-card">
+            <span class="detail-badge" id="voiture-marque">BMW</span>
+            <h1 id="voiture-titre">Détails voiture</h1>
+            <p id="voiture-description"></p>
+            <div class="detail-features">
+                <div>
+                    <strong>Prix</strong>
+                    <p id="voiture-prix"></p>
+                </div>
+                <div>
+                    <strong>Moteur</strong>
+                    <p id="voiture-moteur"></p>
+                </div>
+                <div>
+                    <strong>Puissance</strong>
+                    <p id="voiture-chevaux"></p>
+                </div>
+                <div>
+                    <strong>Couple</strong>
+                    <p id="voiture-couple"></p>
+                </div>
+                <div>
+                    <strong>0-100 km/h</strong>
+                    <p id="voiture-zero100"></p>
+                </div>
+                <div>
+                    <strong>Vitesse max</strong>
+                    <p id="voiture-vitesse"></p>
+                </div>
+            </div>
+            <p class="detail-biography" id="voiture-biographie"></p>
+            <div class="detail-actions">
+                <button class="btn btn-primary" onclick="ajouterAuPanier()">Ajouter au panier</button>
+                <a class="btn btn-secondary" href="produits.html">Retour aux voitures</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="../javascript/produits.js"></script>
+<script src="../javascript/voiture-detail.js"></script>
+
+</body>
+</html>
+
